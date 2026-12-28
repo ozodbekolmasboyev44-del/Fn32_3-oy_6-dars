@@ -1,0 +1,5 @@
+gap = input("Gap kiriting: ")
+soz = gap.split()
+num = list(filter(lambda x: len(x) > 5, soz))
+natija = "-".join(num)
+print(natija)
